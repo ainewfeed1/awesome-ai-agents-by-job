@@ -50,6 +50,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Gem AI Sourcing Agent](https://www.gem.com/) - Searches external profiles and past applicants to surface candidates for a recruiter to review.
 - [hireEZ EZ Agent](https://hireez.com/ez-agent/) - Combines candidate sourcing, outreach and follow-up work in a recruiting campaign.
 - [Humanly](https://www.humanly.io/) - Collects answers from applicants and coordinates interview times for high-volume hiring teams.
+- [Infyva](https://infyva.ai/) - Interviews each applicant by voice with the same questions and rubric, then prepares per-skill scores for a person to review.
 - [Juicebox](https://juicebox.ai/) - Interprets a description of a role and builds a candidate pipeline that recruiters can refine.
 - [Metaview](https://www.metaview.ai/) - Captures interview conversations and prepares structured notes for the hiring team.
 - [Paradox](https://www.paradox.ai/) - Answers candidate questions and arranges interview times through a conversational interface.
