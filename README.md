@@ -62,6 +62,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Copy.ai](https://www.copy.ai/) - Combines research, brand instructions and reusable workflows to produce campaign copy from a brief.
 - [Jasper Agents](https://www.jasper.ai/agents) - Turns a marketing brief into related assets for different channels using a shared brand voice.
 - [Lindy](https://www.lindy.ai/) - Connects marketing tools to prepare recurring client reports and coordinate content tasks.
+- [Vidmoat](https://vidmoat.com/) - Edits uploaded footage from a plain-language brief into a captioned, colour-graded video on an editable timeline for a person to review.
 - [Writesonic](https://writesonic.com/) - Tracks brand mentions in AI search answers and uses the findings to guide content updates.
 
 ## Finance & Accounting
