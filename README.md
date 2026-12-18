@@ -5,6 +5,8 @@
 
 Find an agent by the work you want to delegate. Each entry describes what the agent takes on and what it produces for you to review.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-agents-by-job/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
